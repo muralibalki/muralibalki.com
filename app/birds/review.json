@@ -1423,11 +1423,11 @@
       "speciesUnresolved": false
     },
     "1cc4def4a340ad62a9477eccf894bf60db7a881ca102444eb4c329c20debae8f-0": {
-      "common": "Flicker sp.",
-      "scientific": "Colaptes",
+      "common": "Northern Flicker",
+      "scientific": "Colaptes auratus",
       "unsure": false,
       "source": "User confirmed",
-      "speciesUnresolved": true
+      "speciesUnresolved": false
     },
     "98c684a7e39d9f26f6366098b6336a0b3dfa5e792619d994fe980ac985a4fc8f-0": {
       "common": "Vermilion Flycatcher",
@@ -1463,11 +1463,11 @@
       "speciesUnresolved": false
     },
     "d5b53a2c888be5749177e9b1f99aa4e61a3241e2d27f25982f34ef4efc901b88-0": {
-      "common": "Flicker sp.",
-      "scientific": "Colaptes",
+      "common": "Northern Flicker",
+      "scientific": "Colaptes auratus",
       "unsure": false,
       "source": "User confirmed",
-      "speciesUnresolved": true
+      "speciesUnresolved": false
     },
     "56c6500081d73197b379072587480b4d7e100a75d2a4ef7764bed8fda0a7081b-0": {
       "common": "Black-tailed Gnatcatcher",
