@@ -1442,8 +1442,9 @@
     "3f7d32ef7df5c4732164907f9b8a099e3353e0a992668fbc1e2297f9318dc460-0": {
       "common": "Northern Rough-winged Swallow",
       "scientific": "Stelgidopteryx serripennis",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "cec77451efe945e7747b63d8578f9ec247fd07654a20f2ad57d5a8fe28d7002e-0": {
       "common": "Redhead",
@@ -1451,10 +1452,11 @@
       "source": "Visual review"
     },
     "f6f83ed95650050a16b67c477c85f8f799ad9f25c10e08c2d58a22f5efca8f7c-0": {
-      "common": "Horned Grebe",
-      "scientific": "Podiceps auritus",
-      "unsure": true,
-      "source": "Visual review"
+      "common": "Eared Grebe",
+      "scientific": "Podiceps nigricollis",
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "d5b53a2c888be5749177e9b1f99aa4e61a3241e2d27f25982f34ef4efc901b88-0": {
       "common": "Northern Flicker",
@@ -1477,14 +1479,16 @@
     "aae516cc99bb62c2cba82538bcea2e77dfd911a286122f7456c650e2358eebb9-0": {
       "common": "Black-tailed Gnatcatcher",
       "scientific": "Polioptila melanura",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "0c2a5a131d2e29a8bece144d0efbe7433900afb2770df5adeab218cbf81c0d1e-0": {
       "common": "Say's Phoebe",
       "scientific": "Sayornis saya",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "c8214136226b78bd4dc66344478f7ae8ee837a6dc04d826ac315ca13c102b09c-0": {
       "common": "Say's Phoebe",
@@ -1503,6 +1507,48 @@
       "scientific": "Sphyrapicus ruber",
       "unsure": true,
       "source": "Visual review"
+    },
+    "3ec360a3e9aefd4e675a7354e2b7901c6abaf38f288b91ab871de45a72d60052-visual": {
+      "common": "Ruby-crowned Kinglet",
+      "scientific": "Corthylio calendula",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "dadc626c74f68850ebd932139c5e7d6a7e34d22d3f473dbb8945123e4a4fbbd7-visual": {
+      "common": "Ruby-crowned Kinglet",
+      "scientific": "Corthylio calendula",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "d5e4ae73387eabea52da66de43e18e033997106fde1f646f3d1c9a2a6df0aaaf-visual": {
+      "common": "Costa's Hummingbird",
+      "scientific": "Calypte costae",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "08e6f4f9cc050aee2daccb248319f16dd196c290e56aa9ac87034a355ca129d9-visual": {
+      "common": "Anna's Hummingbird",
+      "scientific": "Calypte anna",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "56173750d8ab29c2236a70ef15748ebba18faae789581fecfee329ece48751d4-visual": {
+      "common": "Vermilion Flycatcher",
+      "scientific": "Pyrocephalus rubinus",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "5c58f078dd7178ba3763e0a9259243b2d63a6ff736c7cac146e9c7c724af7883-visual": {
+      "common": "Black-tailed Gnatcatcher",
+      "scientific": "Polioptila melanura",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
     }
   }
 }
