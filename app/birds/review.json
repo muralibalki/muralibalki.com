@@ -1493,8 +1493,9 @@
     "c8214136226b78bd4dc66344478f7ae8ee837a6dc04d826ac315ca13c102b09c-0": {
       "common": "Say's Phoebe",
       "scientific": "Sayornis saya",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "27599946847cd482ca25a4325b3d9f79461d4b1c452a0b1324952d90ba10a309-0": {
       "common": "Red-breasted Sapsucker",
