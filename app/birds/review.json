@@ -1418,26 +1418,30 @@
     "81f0012917182340c06c379eea06aabe7e89e50e101d791d1eed5c781daebb4a-0": {
       "common": "Ruby-crowned Kinglet",
       "scientific": "Corthylio calendula",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "1cc4def4a340ad62a9477eccf894bf60db7a881ca102444eb4c329c20debae8f-0": {
-      "common": "Gilded Flicker",
-      "scientific": "Colaptes chrysoides",
-      "unsure": true,
-      "source": "Visual review"
+      "common": "Flicker sp.",
+      "scientific": "Colaptes",
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": true
     },
     "98c684a7e39d9f26f6366098b6336a0b3dfa5e792619d994fe980ac985a4fc8f-0": {
       "common": "Vermilion Flycatcher",
       "scientific": "Pyrocephalus rubinus",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "cb663cd755a7f7a2cb92bedf67fa75361ce205e11f8cb7fbc5447258d39237ec-0": {
       "common": "Vermilion Flycatcher",
       "scientific": "Pyrocephalus rubinus",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "3f7d32ef7df5c4732164907f9b8a099e3353e0a992668fbc1e2297f9318dc460-0": {
       "common": "Northern Rough-winged Swallow",
@@ -1459,22 +1463,25 @@
       "speciesUnresolved": false
     },
     "d5b53a2c888be5749177e9b1f99aa4e61a3241e2d27f25982f34ef4efc901b88-0": {
-      "common": "Northern Flicker",
-      "scientific": "Colaptes auratus",
-      "unsure": true,
-      "source": "Visual review"
+      "common": "Flicker sp.",
+      "scientific": "Colaptes",
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": true
     },
     "56c6500081d73197b379072587480b4d7e100a75d2a4ef7764bed8fda0a7081b-0": {
       "common": "Black-tailed Gnatcatcher",
       "scientific": "Polioptila melanura",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "d8578d67c2b7db349566eea55d73d4b2129cbc44037d0b8d01a0830c7c98a83b-0": {
       "common": "Black-tailed Gnatcatcher",
       "scientific": "Polioptila melanura",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "aae516cc99bb62c2cba82538bcea2e77dfd911a286122f7456c650e2358eebb9-0": {
       "common": "Black-tailed Gnatcatcher",
@@ -1506,8 +1513,9 @@
     "8678ea7b8e7a1425b1421c9c139c7fb7c8a4072cc9f067a40acbcef463b0fa05-0": {
       "common": "Red-breasted Sapsucker",
       "scientific": "Sphyrapicus ruber",
-      "unsure": true,
-      "source": "Visual review"
+      "unsure": false,
+      "source": "User confirmed",
+      "speciesUnresolved": false
     },
     "3ec360a3e9aefd4e675a7354e2b7901c6abaf38f288b91ab871de45a72d60052-visual": {
       "common": "Ruby-crowned Kinglet",
@@ -1561,6 +1569,34 @@
     "64e0448ee0507abae0b5a0be8d21e8d611066923a0d395d355b71ce8d1af9881-visual": {
       "common": "Anna's Hummingbird",
       "scientific": "Calypte anna",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "2a9ae970627cd602ec85f880f05aebf4e0f784623b15726785c42553ca3a4bd5-visual": {
+      "common": "Ruby-crowned Kinglet",
+      "scientific": "Corthylio calendula",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "a82a6d8a788793b8723ea38583ee354135ae01fac5e7b120b7b24029339f51f9-visual": {
+      "common": "Anna's Hummingbird",
+      "scientific": "Calypte anna",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "b3f58d8844867b9690bc0bcb5479f7611b7fdc12b0d1de43659b98d450195144-visual": {
+      "common": "Black-tailed Gnatcatcher",
+      "scientific": "Polioptila melanura",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "572b05eb26a6b750e21a1d4b84cbc349ca766330342fcaecb2245004f8103968-visual": {
+      "common": "Red-breasted Sapsucker",
+      "scientific": "Sphyrapicus ruber",
       "source": "User confirmed",
       "unsure": false,
       "speciesUnresolved": false
