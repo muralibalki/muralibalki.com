@@ -1,10 +1,11 @@
 "use client";
 
+import { compareCapture } from "./species";
 import { Fragment, useMemo, useRef, useState, type CSSProperties } from "react";
 
 export type GalleryPhoto = {
   id: string; filename: string; album: string; src: string;
-  details: Record<string, string>; date: string | null; width?: number; height?: number;
+  details: Record<string, string>; date: string | null; captured: string; width?: number; height?: number;
   species: { common: string; scientific: string }[];
 };
 
@@ -30,7 +31,7 @@ function Caption({ photo }: { photo: GalleryPhoto }) {
 
 export function PhotoGallery({ photos, total }: { photos: GalleryPhoto[]; total: number }) {
   const [query, setQuery] = useState("");
-  const [order, setOrder] = useState("name-asc");
+  const [order, setOrder] = useState("date-desc");
   const [index, setIndex] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const visible = useMemo(() => {
@@ -39,9 +40,8 @@ export function PhotoGallery({ photos, total }: { photos: GalleryPhoto[]; total:
       .some(value => value.toLowerCase().includes(term))).sort((a, b) => {
         const byName = a.species[0].common.localeCompare(b.species[0].common, "en");
         if (order.startsWith("date")) {
-          if (!!a.date !== !!b.date) return a.date ? -1 : 1;
-          const byDate = (a.date ?? "").localeCompare(b.date ?? "");
-          if (byDate) return order === "date-desc" ? -byDate : byDate;
+          const byDate = compareCapture(a.captured, b.captured, order === "date-desc");
+          if (byDate) return byDate;
         }
         return (order === "name-desc" ? -byName : byName) || a.filename.localeCompare(b.filename, "en") || a.id.localeCompare(b.id);
       });

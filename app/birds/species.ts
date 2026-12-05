@@ -4,6 +4,12 @@ export function speciesKey(name: string) {
   return name.replace(/ *\(tentative\)$/i, "").trim().toLowerCase();
 }
 
+export function compareCapture(a: string, b: string, newest: boolean) {
+  if (!a || !b) return Number(!a) - Number(!b);
+  const byDate = a.localeCompare(b);
+  return newest ? -byDate : byDate;
+}
+
 export type SpeciesCount = { total: number; photographed: number; unpictured: string[] };
 
 export type BirdEdit = {
@@ -28,6 +34,7 @@ export function applyReview(original: Bird, edit?: BirdEdit) {
 export type InventoryRow = ReturnType<typeof applyReview> & {
   album: "mostly birds" | "interesting birds";
   countedSpecies: string;
+  captured: string;
   showOnBirds: boolean;
   showOnAllBirds: boolean;
 };

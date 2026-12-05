@@ -1,6 +1,6 @@
 "use client";
 
-import { applyReview, type InventoryRow, type BirdEdit, type SpeciesCount, type Bird } from "./species";
+import { applyReview, compareCapture, type InventoryRow, type BirdEdit, type SpeciesCount, type Bird } from "./species";
 import { useEffect, useState } from "react";
 
 type Review = { title: string; description: string; edits: Record<string, BirdEdit> };
@@ -42,11 +42,11 @@ export function BirdTable({ birds, initial, speciesCount, collection = false }: 
     setStatus("Unsaved edits");
   }
   const [query, setQuery] = useState("");
-  const [order, setOrder] = useState("common-asc");
+  const [order, setOrder] = useState("date-desc");
   const [minimum, setMinimum] = useState("");
   const [field, direction] = order.split("-");
   const reviewed = version
-    ? birds.map(row => applyReview(row.original, review.edits[row.key]))
+    ? birds.map(row => ({...row, ...applyReview(row.original, review.edits[row.key])}))
     : birds;
   const { total, photographed, unpictured } = speciesCount;
   const rows = reviewed.filter(bird => {
@@ -54,6 +54,9 @@ export function BirdTable({ birds, initial, speciesCount, collection = false }: 
     return (editing || !bird.hidden) && names.includes(query.trim().toLowerCase()) &&
       (!minimum || (bird.confidence ?? -1) * 100 >= Number(minimum));
   }).sort((a, b) => {
+    if (field === "date") {
+      return compareCapture(a.captured, b.captured, direction === "desc") || a.key.localeCompare(b.key);
+    }
     if (field === "confidence" && (a.confidence == null) !== (b.confidence == null)) {
       return a.confidence == null ? 1 : -1;
     }
@@ -115,6 +118,8 @@ export function BirdTable({ birds, initial, speciesCount, collection = false }: 
       <label>Minimum confidence (%) <input type="number" min="0" max="100" step="any"
         value={minimum} onChange={event => setMinimum(event.target.value)} /></label>
       <label>Sort by <select value={order} onChange={event => setOrder(event.target.value)}>
+        <option value="date-desc">Newest first</option>
+        <option value="date-asc">Oldest first</option>
         <option value="common-asc">Common name A–Z</option>
         <option value="common-desc">Common name Z–A</option>
         <option value="scientific-asc">Scientific name A–Z</option>

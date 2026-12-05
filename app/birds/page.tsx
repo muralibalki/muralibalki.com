@@ -14,7 +14,7 @@ for (const row of birdInventory) {
     photo = {
       id: row.id, filename: row.filename ?? row.id, album: row.album,
       src: row.archive ? `/all-bird-photos/${row.id}.webp` : `/bird-photos/${row.id}.jpg`,
-      width: details?.width, height: details?.height, date: details?.date ?? null, details: details?.details ?? {}, species: [],
+      captured: row.captured, width: details?.width, height: details?.height, date: details?.date ?? null, details: details?.details ?? {}, species: [],
     };
     photos.set(row.id, photo);
   }

@@ -1,3 +1,4 @@
+import photoMetadata from "./photo-metadata.json";
 import base from "./catalog.json";
 import archive from "../all-birds/catalog.json";
 import visual from "./visual.json";
@@ -7,6 +8,7 @@ import mostlyBirdsPhotos from "../../content/gallery/processed.json";
 
 import { applyReview, speciesKey, type Bird, type BirdEdit, type InventoryRow, type SpeciesCount } from "./species";
 
+const metadata: Record<string, {date: string | null; details?: Record<string, string>}> = photoMetadata;
 const edits: Record<string, BirdEdit> = settings.edits;
 const primaryIds = new Set(Object.keys(mostlyBirdsPhotos));
 
@@ -22,6 +24,7 @@ export const birdInventory: InventoryRow[] = [...base, ...additional, ...visual]
   const primary = primaryIds.has(row.id);
   return {
     ...row, countedSpecies,
+    captured: metadata[row.id]?.date ? [metadata[row.id].date, metadata[row.id].details?.["Capture time"]].filter(Boolean).join("T") : "",
     album: primary ? "mostly birds" : "interesting birds",
     showOnAllBirds: !row.hidden,
     showOnBirds: primary && Boolean(countedSpecies),
