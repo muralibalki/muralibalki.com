@@ -6548,7 +6548,7 @@
     "common": "Western Meadowlark",
     "scientific": "Sturnella neglecta",
     "confidence": 0.7707018256187439,
-    "filename": "_55A2704.jpg",
+    "filename": "_55A2704(1).jpg",
     "archive": true
   },
   {
@@ -7458,6 +7458,249 @@
     "scientific": "Setophaga coronata",
     "confidence": 0.9998093247413635,
     "filename": "_55A0404.jpg",
+    "archive": true
+  },
+  {
+    "id": "c08a993afbba803df3b113718a605c6309bccba19c3eca6ca4aa45997d500c50",
+    "entry": "c08a993afbba803df3b113718a605c6309bccba19c3eca6ca4aa45997d500c50-0",
+    "common": "American Pipit",
+    "scientific": "Anthus rubescens",
+    "confidence": 0.9585540890693665,
+    "filename": "_55A2741.jpg",
+    "archive": true
+  },
+  {
+    "id": "e9c4dc5071fa1124dd7c80e977100c52dfe7fc9adccae991ea281201cd62b3a5",
+    "entry": "e9c4dc5071fa1124dd7c80e977100c52dfe7fc9adccae991ea281201cd62b3a5-0",
+    "common": "American Wigeon",
+    "scientific": "Mareca americana",
+    "confidence": 0.9997960925102234,
+    "filename": "_55A5574.jpg",
+    "archive": true
+  },
+  {
+    "id": "56c6500081d73197b379072587480b4d7e100a75d2a4ef7764bed8fda0a7081b",
+    "entry": "56c6500081d73197b379072587480b4d7e100a75d2a4ef7764bed8fda0a7081b-0",
+    "common": "Black-tailed Gnatcatcher",
+    "scientific": "Polioptila melanura",
+    "confidence": 0.7235053777694702,
+    "filename": "_55A5166.jpg",
+    "archive": true
+  },
+  {
+    "id": "d8578d67c2b7db349566eea55d73d4b2129cbc44037d0b8d01a0830c7c98a83b",
+    "entry": "d8578d67c2b7db349566eea55d73d4b2129cbc44037d0b8d01a0830c7c98a83b-0",
+    "common": "Black-tailed Gnatcatcher",
+    "scientific": "Polioptila melanura",
+    "confidence": 0.8124625086784363,
+    "filename": "_55A5434.jpg",
+    "archive": true
+  },
+  {
+    "id": "1cc4def4a340ad62a9477eccf894bf60db7a881ca102444eb4c329c20debae8f",
+    "entry": "1cc4def4a340ad62a9477eccf894bf60db7a881ca102444eb4c329c20debae8f-0",
+    "common": "Gilded Flicker",
+    "scientific": "Colaptes chrysoides",
+    "confidence": 0.9945430755615234,
+    "filename": "_55A1813.jpg",
+    "archive": true
+  },
+  {
+    "id": "b86efd67561dae6cdc9e4c21eff5074290dcee850f6680b39d5fbe50b8be76e2",
+    "entry": "b86efd67561dae6cdc9e4c21eff5074290dcee850f6680b39d5fbe50b8be76e2-0",
+    "common": "Great-tailed Grackle",
+    "scientific": "Quiscalus mexicanus",
+    "confidence": 0.3346877098083496,
+    "filename": "_55A2847.jpg",
+    "archive": true
+  },
+  {
+    "id": "0d94de927cf1127be0891d529407dbe50da3da6bfc05859e8641c98cd3beaf6d",
+    "entry": "0d94de927cf1127be0891d529407dbe50da3da6bfc05859e8641c98cd3beaf6d-0",
+    "common": "Greater Roadrunner",
+    "scientific": "Geococcyx californianus",
+    "confidence": 0.9995481371879578,
+    "filename": "_55A4203.jpg",
+    "archive": true
+  },
+  {
+    "id": "7775fa6644733626df2cadf234cf549d8f8a81e5794462bc3d0432017970643f",
+    "entry": "7775fa6644733626df2cadf234cf549d8f8a81e5794462bc3d0432017970643f-0",
+    "common": "Greater Roadrunner",
+    "scientific": "Geococcyx californianus",
+    "confidence": 0.9998798370361328,
+    "filename": "_55A4227.jpg",
+    "archive": true
+  },
+  {
+    "id": "798413f69cbc71e571c4692d2add9dc23d9806ccec4e0f5e36311d95efa32fd9",
+    "entry": "798413f69cbc71e571c4692d2add9dc23d9806ccec4e0f5e36311d95efa32fd9-0",
+    "common": "Northern Flicker",
+    "scientific": "Colaptes auratus",
+    "confidence": 0.9331271648406982,
+    "filename": "_55A9454.jpg",
+    "archive": true
+  },
+  {
+    "id": "d5b53a2c888be5749177e9b1f99aa4e61a3241e2d27f25982f34ef4efc901b88",
+    "entry": "d5b53a2c888be5749177e9b1f99aa4e61a3241e2d27f25982f34ef4efc901b88-0",
+    "common": "Northern Flicker",
+    "scientific": "Colaptes auratus",
+    "confidence": 0.025992989540100098,
+    "filename": "_55A4875.jpg",
+    "archive": true
+  },
+  {
+    "id": "27599946847cd482ca25a4325b3d9f79461d4b1c452a0b1324952d90ba10a309",
+    "entry": "27599946847cd482ca25a4325b3d9f79461d4b1c452a0b1324952d90ba10a309-0",
+    "common": "Red-breasted Sapsucker",
+    "scientific": "Sphyrapicus ruber",
+    "confidence": 0.7686319947242737,
+    "filename": "_55A9655.jpg",
+    "archive": true
+  },
+  {
+    "id": "8a71d51f425220ef635df3096ece0cf93f72471f8b01a4ca81fd6fd3c461027c",
+    "entry": "8a71d51f425220ef635df3096ece0cf93f72471f8b01a4ca81fd6fd3c461027c-0",
+    "common": "Red-breasted Sapsucker",
+    "scientific": "Sphyrapicus ruber",
+    "confidence": 0.9059560894966125,
+    "filename": "_55A1298.jpg",
+    "archive": true
+  },
+  {
+    "id": "8678ea7b8e7a1425b1421c9c139c7fb7c8a4072cc9f067a40acbcef463b0fa05",
+    "entry": "8678ea7b8e7a1425b1421c9c139c7fb7c8a4072cc9f067a40acbcef463b0fa05-0",
+    "common": "Red-naped Sapsucker",
+    "scientific": "Sphyrapicus nuchalis",
+    "confidence": 0.8571617007255554,
+    "filename": "_55A9798.jpg",
+    "archive": true
+  },
+  {
+    "id": "81f0012917182340c06c379eea06aabe7e89e50e101d791d1eed5c781daebb4a",
+    "entry": "81f0012917182340c06c379eea06aabe7e89e50e101d791d1eed5c781daebb4a-0",
+    "common": "Ruby-crowned Kinglet",
+    "scientific": "Corthylio calendula",
+    "confidence": 0.00011994794476777315,
+    "filename": "_55A1686.jpg",
+    "archive": true
+  },
+  {
+    "id": "c8214136226b78bd4dc66344478f7ae8ee837a6dc04d826ac315ca13c102b09c",
+    "entry": "c8214136226b78bd4dc66344478f7ae8ee837a6dc04d826ac315ca13c102b09c-0",
+    "common": "Say's Phoebe",
+    "scientific": "Sayornis saya",
+    "confidence": 0.3756503164768219,
+    "filename": "_55A5993.jpg",
+    "archive": true
+  },
+  {
+    "id": "cf1cebac1b2a338290ae4be92c32ce54f81d831897eb404300fa6970ec6c235e",
+    "entry": "cf1cebac1b2a338290ae4be92c32ce54f81d831897eb404300fa6970ec6c235e-0",
+    "common": "Snowy Egret",
+    "scientific": "Egretta thula",
+    "confidence": 0.540238618850708,
+    "filename": "_55A3630.jpg",
+    "archive": true
+  },
+  {
+    "id": "06ab8afa62d32dc38d09add30ee55395fd7716fb76c627ae5ad0bd78f2a6f83f",
+    "entry": "06ab8afa62d32dc38d09add30ee55395fd7716fb76c627ae5ad0bd78f2a6f83f-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.999981164932251,
+    "filename": "_55A9884.jpg",
+    "archive": true
+  },
+  {
+    "id": "33f8c212c8ae923c7f14ab5f381a3d53512ecbf5c479097e17b13c16d60105f3",
+    "entry": "33f8c212c8ae923c7f14ab5f381a3d53512ecbf5c479097e17b13c16d60105f3-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.9999750852584839,
+    "filename": "_55A9614.jpg",
+    "archive": true
+  },
+  {
+    "id": "3f86570dd7fb1e5dd895d9bd8c182c1f5fe677fa9c51b50f6e713837ec0bcba5",
+    "entry": "3f86570dd7fb1e5dd895d9bd8c182c1f5fe677fa9c51b50f6e713837ec0bcba5-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.9999164342880249,
+    "filename": "_55A9503.jpg",
+    "archive": true
+  },
+  {
+    "id": "48e81abf2a89217f96f443eef3e83b89fdd42de69f13657590f01e2aca5e3334",
+    "entry": "48e81abf2a89217f96f443eef3e83b89fdd42de69f13657590f01e2aca5e3334-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.9991281628608704,
+    "filename": "_55A0364.jpg",
+    "archive": true
+  },
+  {
+    "id": "58c3b4f9de1d013fc2a57b77a1865df5ac46c3815e3417d34759e9ac483a7ed5",
+    "entry": "58c3b4f9de1d013fc2a57b77a1865df5ac46c3815e3417d34759e9ac483a7ed5-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.9997187256813049,
+    "filename": "_55A9628.jpg",
+    "archive": true
+  },
+  {
+    "id": "7a2b184405672f2ef941cd321b4270c1603fe1c393d8a71da8da7298755ad903",
+    "entry": "7a2b184405672f2ef941cd321b4270c1603fe1c393d8a71da8da7298755ad903-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.9999794960021973,
+    "filename": "_55A0550.jpg",
+    "archive": true
+  },
+  {
+    "id": "ad1e85b9e71a41863a210e6d3df5a15a4fbc74fa197196d07cf8c84e2b62dd32",
+    "entry": "ad1e85b9e71a41863a210e6d3df5a15a4fbc74fa197196d07cf8c84e2b62dd32-0",
+    "common": "Varied Thrush",
+    "scientific": "Ixoreus naevius",
+    "confidence": 0.9999921321868896,
+    "filename": "_55A0743.jpg",
+    "archive": true
+  },
+  {
+    "id": "98c684a7e39d9f26f6366098b6336a0b3dfa5e792619d994fe980ac985a4fc8f",
+    "entry": "98c684a7e39d9f26f6366098b6336a0b3dfa5e792619d994fe980ac985a4fc8f-0",
+    "common": "Vermilion Flycatcher",
+    "scientific": "Pyrocephalus rubinus",
+    "confidence": 0.9880119562149048,
+    "filename": "_55A2703.jpg",
+    "archive": true
+  },
+  {
+    "id": "cb663cd755a7f7a2cb92bedf67fa75361ce205e11f8cb7fbc5447258d39237ec",
+    "entry": "cb663cd755a7f7a2cb92bedf67fa75361ce205e11f8cb7fbc5447258d39237ec-0",
+    "common": "Vermilion Flycatcher",
+    "scientific": "Pyrocephalus rubinus",
+    "confidence": 0.9993995428085327,
+    "filename": "_55A2704.jpg",
+    "archive": true
+  },
+  {
+    "id": "c24b18c58d7db7626dc39244303f35af86eb0c01a6d7498af975755d8fc5054c",
+    "entry": "c24b18c58d7db7626dc39244303f35af86eb0c01a6d7498af975755d8fc5054c-0",
+    "common": "White-faced Ibis",
+    "scientific": "Plegadis chihi",
+    "confidence": 0.9940915703773499,
+    "filename": "_55A6203.jpg",
+    "archive": true
+  },
+  {
+    "id": "54080e74ea85907f8d660acdbac9f0978b95f7d343795abc219680fbce73fa31",
+    "entry": "54080e74ea85907f8d660acdbac9f0978b95f7d343795abc219680fbce73fa31-0",
+    "common": "Yellow-rumped Warbler",
+    "scientific": "Setophaga coronata",
+    "confidence": 0.9976964592933655,
+    "filename": "_55A1625.jpg",
     "archive": true
   }
 ]

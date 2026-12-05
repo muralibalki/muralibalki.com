@@ -1414,6 +1414,95 @@
       "scientific": "Limosa fedoa",
       "source": "User confirmed",
       "unsure": false
+    },
+    "81f0012917182340c06c379eea06aabe7e89e50e101d791d1eed5c781daebb4a-0": {
+      "common": "Ruby-crowned Kinglet",
+      "scientific": "Corthylio calendula",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "1cc4def4a340ad62a9477eccf894bf60db7a881ca102444eb4c329c20debae8f-0": {
+      "common": "Gilded Flicker",
+      "scientific": "Colaptes chrysoides",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "98c684a7e39d9f26f6366098b6336a0b3dfa5e792619d994fe980ac985a4fc8f-0": {
+      "common": "Vermilion Flycatcher",
+      "scientific": "Pyrocephalus rubinus",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "cb663cd755a7f7a2cb92bedf67fa75361ce205e11f8cb7fbc5447258d39237ec-0": {
+      "common": "Vermilion Flycatcher",
+      "scientific": "Pyrocephalus rubinus",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "3f7d32ef7df5c4732164907f9b8a099e3353e0a992668fbc1e2297f9318dc460-0": {
+      "common": "Northern Rough-winged Swallow",
+      "scientific": "Stelgidopteryx serripennis",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "cec77451efe945e7747b63d8578f9ec247fd07654a20f2ad57d5a8fe28d7002e-0": {
+      "common": "Redhead",
+      "scientific": "Aythya americana",
+      "source": "Visual review"
+    },
+    "f6f83ed95650050a16b67c477c85f8f799ad9f25c10e08c2d58a22f5efca8f7c-0": {
+      "common": "Horned Grebe",
+      "scientific": "Podiceps auritus",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "d5b53a2c888be5749177e9b1f99aa4e61a3241e2d27f25982f34ef4efc901b88-0": {
+      "common": "Northern Flicker",
+      "scientific": "Colaptes auratus",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "56c6500081d73197b379072587480b4d7e100a75d2a4ef7764bed8fda0a7081b-0": {
+      "common": "Black-tailed Gnatcatcher",
+      "scientific": "Polioptila melanura",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "d8578d67c2b7db349566eea55d73d4b2129cbc44037d0b8d01a0830c7c98a83b-0": {
+      "common": "Black-tailed Gnatcatcher",
+      "scientific": "Polioptila melanura",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "aae516cc99bb62c2cba82538bcea2e77dfd911a286122f7456c650e2358eebb9-0": {
+      "common": "Black-tailed Gnatcatcher",
+      "scientific": "Polioptila melanura",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "0c2a5a131d2e29a8bece144d0efbe7433900afb2770df5adeab218cbf81c0d1e-0": {
+      "common": "Say's Phoebe",
+      "scientific": "Sayornis saya",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "c8214136226b78bd4dc66344478f7ae8ee837a6dc04d826ac315ca13c102b09c-0": {
+      "common": "Say's Phoebe",
+      "scientific": "Sayornis saya",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "27599946847cd482ca25a4325b3d9f79461d4b1c452a0b1324952d90ba10a309-0": {
+      "common": "Red-breasted Sapsucker",
+      "scientific": "Sphyrapicus ruber",
+      "unsure": true,
+      "source": "Visual review"
+    },
+    "8678ea7b8e7a1425b1421c9c139c7fb7c8a4072cc9f067a40acbcef463b0fa05-0": {
+      "common": "Red-breasted Sapsucker",
+      "scientific": "Sphyrapicus ruber",
+      "unsure": true,
+      "source": "Visual review"
     }
   }
 }

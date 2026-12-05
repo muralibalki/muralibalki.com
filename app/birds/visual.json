@@ -225,7 +225,7 @@
   {
     "id": "d45313356c4eb5e28d93495b862ade20064c140036e5beed80a184930fa0fcaf",
     "entry": "d45313356c4eb5e28d93495b862ade20064c140036e5beed80a184930fa0fcaf-visual",
-    "filename": "_55A0902.jpg",
+    "filename": "_55A0902(1).jpg",
     "common": "Western Bluebird",
     "scientific": "Sialia mexicana",
     "archive": true,
@@ -3109,7 +3109,7 @@
   {
     "id": "7df78fbd88827cbbbfb232a2ec49229e59169e77f4b388965e88552ae6616b65",
     "entry": "7df78fbd88827cbbbfb232a2ec49229e59169e77f4b388965e88552ae6616b65-visual",
-    "filename": "_55A0823.jpg",
+    "filename": "_55A0823(1).jpg",
     "common": "Yellow-rumped Warbler",
     "scientific": "Setophaga coronata",
     "archive": true,
@@ -5813,6 +5813,149 @@
     "archive": true,
     "source": "Visual review",
     "album": 2,
+    "unsure": true
+  },
+  {
+    "id": "3ec360a3e9aefd4e675a7354e2b7901c6abaf38f288b91ab871de45a72d60052",
+    "entry": "3ec360a3e9aefd4e675a7354e2b7901c6abaf38f288b91ab871de45a72d60052-visual",
+    "filename": "_55A1681.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Ruby-crowned Kinglet",
+    "scientific": "Corthylio calendula",
+    "unsure": true
+  },
+  {
+    "id": "2a9ae970627cd602ec85f880f05aebf4e0f784623b15726785c42553ca3a4bd5",
+    "entry": "2a9ae970627cd602ec85f880f05aebf4e0f784623b15726785c42553ca3a4bd5-visual",
+    "filename": "_55A1722.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 2,
+    "common": "Ruby-crowned Kinglet",
+    "scientific": "Corthylio calendula",
+    "unsure": true
+  },
+  {
+    "id": "dadc626c74f68850ebd932139c5e7d6a7e34d22d3f473dbb8945123e4a4fbbd7",
+    "entry": "dadc626c74f68850ebd932139c5e7d6a7e34d22d3f473dbb8945123e4a4fbbd7-visual",
+    "filename": "_55A1762.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Ruby-crowned Kinglet",
+    "scientific": "Corthylio calendula",
+    "unsure": true
+  },
+  {
+    "id": "d5e4ae73387eabea52da66de43e18e033997106fde1f646f3d1c9a2a6df0aaaf",
+    "entry": "d5e4ae73387eabea52da66de43e18e033997106fde1f646f3d1c9a2a6df0aaaf-visual",
+    "filename": "_55A1917.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
+    "unsure": true
+  },
+  {
+    "id": "a82a6d8a788793b8723ea38583ee354135ae01fac5e7b120b7b24029339f51f9",
+    "entry": "a82a6d8a788793b8723ea38583ee354135ae01fac5e7b120b7b24029339f51f9-visual",
+    "filename": "_55A1941.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 2,
+    "common": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
+    "unsure": true
+  },
+  {
+    "id": "08e6f4f9cc050aee2daccb248319f16dd196c290e56aa9ac87034a355ca129d9",
+    "entry": "08e6f4f9cc050aee2daccb248319f16dd196c290e56aa9ac87034a355ca129d9-visual",
+    "filename": "_55A2195.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
+    "unsure": true
+  },
+  {
+    "id": "1f969630d8c25d4c616adb9e6e0f8a70b8fee4b3a45f192659a548faa3a9795c",
+    "entry": "1f969630d8c25d4c616adb9e6e0f8a70b8fee4b3a45f192659a548faa3a9795c-visual",
+    "filename": "_55A6091.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
+    "unsure": true
+  },
+  {
+    "id": "3f3025ab6f1d5398548250b08b902badf2c77b59c63ab6b9929bcd58fae4b8fc",
+    "entry": "3f3025ab6f1d5398548250b08b902badf2c77b59c63ab6b9929bcd58fae4b8fc-visual",
+    "filename": "_55A6137.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 2,
+    "common": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
+    "unsure": true
+  },
+  {
+    "id": "64e0448ee0507abae0b5a0be8d21e8d611066923a0d395d355b71ce8d1af9881",
+    "entry": "64e0448ee0507abae0b5a0be8d21e8d611066923a0d395d355b71ce8d1af9881-visual",
+    "filename": "_55A6147.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Anna's Hummingbird",
+    "scientific": "Calypte anna",
+    "unsure": true
+  },
+  {
+    "id": "56173750d8ab29c2236a70ef15748ebba18faae789581fecfee329ece48751d4",
+    "entry": "56173750d8ab29c2236a70ef15748ebba18faae789581fecfee329ece48751d4-visual",
+    "filename": "_55A3914.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Bluebird sp.",
+    "scientific": "Sialia",
+    "unsure": true
+  },
+  {
+    "id": "b3f58d8844867b9690bc0bcb5479f7611b7fdc12b0d1de43659b98d450195144",
+    "entry": "b3f58d8844867b9690bc0bcb5479f7611b7fdc12b0d1de43659b98d450195144-visual",
+    "filename": "_55A5170.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 2,
+    "common": "Black-tailed Gnatcatcher",
+    "scientific": "Polioptila melanura",
+    "unsure": true
+  },
+  {
+    "id": "5c58f078dd7178ba3763e0a9259243b2d63a6ff736c7cac146e9c7c724af7883",
+    "entry": "5c58f078dd7178ba3763e0a9259243b2d63a6ff736c7cac146e9c7c724af7883-visual",
+    "filename": "_55A5443.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 1,
+    "common": "Black-tailed Gnatcatcher",
+    "scientific": "Polioptila melanura",
+    "unsure": true
+  },
+  {
+    "id": "572b05eb26a6b750e21a1d4b84cbc349ca766330342fcaecb2245004f8103968",
+    "entry": "572b05eb26a6b750e21a1d4b84cbc349ca766330342fcaecb2245004f8103968-visual",
+    "filename": "_55A9700.jpg",
+    "archive": true,
+    "source": "Visual review",
+    "album": 2,
+    "common": "Red-breasted Sapsucker",
+    "scientific": "Sphyrapicus ruber",
     "unsure": true
   }
 ]
