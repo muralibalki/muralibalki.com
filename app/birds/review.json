@@ -1549,6 +1549,20 @@
       "source": "User confirmed",
       "unsure": false,
       "speciesUnresolved": false
+    },
+    "1f969630d8c25d4c616adb9e6e0f8a70b8fee4b3a45f192659a548faa3a9795c-visual": {
+      "common": "Anna's Hummingbird",
+      "scientific": "Calypte anna",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
+    },
+    "64e0448ee0507abae0b5a0be8d21e8d611066923a0d395d355b71ce8d1af9881-visual": {
+      "common": "Anna's Hummingbird",
+      "scientific": "Calypte anna",
+      "source": "User confirmed",
+      "unsure": false,
+      "speciesUnresolved": false
     }
   }
 }
